@@ -1,6 +1,7 @@
 const { Client, GatewayIntentBits, Options, ChannelType } = require("discord.js");
 
-const token = "MTUyNjk5OTgzNTA4Nzk5NTA2MA.GpfKT9.DuxCU_3OCaGRF_oxJZfMtwiu9HkXnx7umTNatk";
+// Puxa o token das Environment Variables da Render (mais seguro)
+const token = process.env.TOKEN;
 
 const client = new Client({
   intents: [
